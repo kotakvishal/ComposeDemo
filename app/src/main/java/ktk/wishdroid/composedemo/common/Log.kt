@@ -4,8 +4,8 @@ import android.util.Log
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.SideEffect
 
-/** Every log in this app uses this tag. In Logcat, filter with:  tag:ComposeDemo */
-const val TAG = "ComposeDemo"
+/** Every log in this app uses this tag. In Logcat, filter with:  tag:debugForComposeDemo */
+const val TAG = "debugForComposeDemo"
 
 fun log(message: String) {
     Log.d(TAG, message)

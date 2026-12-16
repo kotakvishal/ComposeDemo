@@ -18,7 +18,7 @@ import ktk.wishdroid.composedemo.common.log
  *   - observable → mutableStateOf(...)   (mutableIntStateOf is the version for Int)
  *   - remembered → remember { ... }      (or it is reset every time the UI is redrawn)
  *
- * Tap both buttons and watch Logcat (tag:ComposeDemo).
+ * Tap both buttons and watch Logcat (tag:debugForComposeDemo).
  *
  * Try:
  *  - Rotate the device: the working count resets. Replace remember with rememberSaveable.

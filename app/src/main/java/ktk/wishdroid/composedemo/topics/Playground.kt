@@ -14,7 +14,7 @@ import ktk.wishdroid.composedemo.ui.theme.ComposeDemoTheme
  * or look at the Preview on the right.
  *
  * Helpers you can use:
- *   log("message")                → prints to Logcat (tag:ComposeDemo)
+ *   log("message")                → prints to Logcat (tag:debugForComposeDemo)
  *   LogRecomposition("MyThing")   → logs every time that composable runs
  */
 

@@ -85,7 +85,7 @@ private fun TopicList(onTopicClick: (Topic) -> Unit) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             item {
-                Text("Tip: open Logcat and filter with  tag:ComposeDemo", style = MaterialTheme.typography.bodySmall)
+                Text("Tip: open Logcat and filter with  tag:debugForComposeDemo", style = MaterialTheme.typography.bodySmall)
             }
             items(Topic.entries) { topic ->
                 Card(onClick = { onTopicClick(topic) }, modifier = Modifier.fillMaxWidth()) {
